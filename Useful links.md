@@ -31,3 +31,8 @@
 * *Edward* - A library for probabilistic modeling, inference, and criticism : http://edwardlib.org/
 
 * Multi-Task Learning in Tensorflow : https://jg8610.github.io/Multi-Task/ 
+
+* *ONNX* - Open Neural Network Exchange :
+  * web : https://onnx.ai/
+  
+  * github : https://github.com/onnx/onnx
