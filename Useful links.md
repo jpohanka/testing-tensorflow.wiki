@@ -32,7 +32,8 @@
 
 * Multi-Task Learning in Tensorflow : https://jg8610.github.io/Multi-Task/ 
 
-* *ONNX* - Open Neural Network Exchange :
-  * web : https://onnx.ai/
-  
-  * github : https://github.com/onnx/onnx
+## ONNX - Open Neural Network Exchange
+
+* Web : https://onnx.ai/
+
+* GitHub : https://github.com/onnx/onnx
