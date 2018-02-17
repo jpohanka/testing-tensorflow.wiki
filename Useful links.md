@@ -8,6 +8,7 @@
 ## MetaFlow
 
 * MetaFlow - Making your data speak to solve your toughest problems : https://blog.metaflow.fr/
+* *TensorFlow: A proposal of good practices for files, folders and models architecture* : https://blog.metaflow.fr/tensorflow-a-proposal-of-good-practices-for-files-folders-and-models-architecture-f23171501ae3
 
 ## Google Research Blog:
 
