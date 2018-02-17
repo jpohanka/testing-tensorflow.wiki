@@ -34,6 +34,8 @@
 
 * Multi-Task Learning in Tensorflow : https://jg8610.github.io/Multi-Task/ 
 
+* Awesome TensorFlow : https://github.com/jtoy/awesome-tensorflow
+
 ## ONNX - Open Neural Network Exchange
 
 * Web : https://onnx.ai/
