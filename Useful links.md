@@ -1,9 +1,24 @@
 # Useful links
 
+## GitHub
+
+* *Edward* - A library for probabilistic modeling, inference, and criticism : http://edwardlib.org/
+
+* Multi-Task Learning in Tensorflow : https://jg8610.github.io/Multi-Task/ 
+
+* Awesome TensorFlow : https://github.com/jtoy/awesome-tensorflow
+
 ## Medium:
 
+* *Dynamic Computation Graphs(DCG) with Tensorflow Fold!!* : https://medium.com/@maheshwar.ligade/dynamic-computation-graphs-dcg-with-tensorflow-fold-33638b2d5754
+
 * *Fitting larger networks into memory* - Yaroslav Bulatov: https://medium.com/@yaroslavvb/fitting-larger-networks-into-memory-583e3c758ff9
+
 * *Simple Reinforcement Learning with Tensorflow Part 0: Q-Learning with Tables and Neural Networks* : https://medium.com/emergent-future/simple-reinforcement-learning-with-tensorflow-part-0-q-learning-with-tables-and-neural-networks-d195264329d0
+
+* *Tensorflow & PyTorch Design Tradeoffs* : https://hackernoon.com/ml-framework-design-reliability-composition-flexibility-9314f72d2c73
+
+* *PyTorch, Dynamic Computational Graphs and Modular Deep Learning* : https://medium.com/intuitionmachine/pytorch-dynamic-computational-graphs-and-modular-deep-learning-7e7f89f18d1
 
 ## MetaFlow
 
@@ -28,16 +43,20 @@
 
 * *TensorFlow Lattice: Flexibility Empowered by Prior Knowledge* : https://research.googleblog.com/2017/10/tensorflow-lattice-flexibility.html
 
-## GitHub
-
-* *Edward* - A library for probabilistic modeling, inference, and criticism : http://edwardlib.org/
-
-* Multi-Task Learning in Tensorflow : https://jg8610.github.io/Multi-Task/ 
-
-* Awesome TensorFlow : https://github.com/jtoy/awesome-tensorflow
-
 ## ONNX - Open Neural Network Exchange
 
 * Web : https://onnx.ai/
 
 * GitHub : https://github.com/onnx/onnx
+
+## Other blogs
+
+* *Tensorflow sucks* : http://nicodjimenez.github.io/2017/10/08/tensorflow.html
+
+## Research papers
+
+* *Chainer: a Next-Generation Open Source Framework for Deep Learning* : http://learningsys.org/papers/LearningSys_2015_paper_33.pdf
+
+* *Deep Learning with Dynamic Computation Graphs* : https://openreview.net/pdf?id=ryrGawqex
+
+* *DyNet: The Dynamic Neural Network Toolkit* : https://arxiv.org/abs/1701.03980
